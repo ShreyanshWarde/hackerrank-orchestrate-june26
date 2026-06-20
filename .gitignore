@@ -1,0 +1,10 @@
+.env
+checkpoints/
+logs
+__pycache__
+venv
+implementation_plan.md
+AGENTS.md
+walkthrough.md
+submission_checklist.md
+one-shot_review_plan.md

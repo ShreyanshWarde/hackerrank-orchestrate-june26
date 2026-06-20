@@ -1,0 +1,19 @@
+{
+  "strategy_a": {
+    "name": "A",
+    "model": "gemini-2.0-flash-lite",
+    "compact_prompt": false,
+    "claim_status_accuracy": 0.8,
+    "correct": 16,
+    "total": 20
+  },
+  "strategy_b": {
+    "name": "B",
+    "model": "gemini-flash-lite-latest",
+    "compact_prompt": true,
+    "claim_status_accuracy": 0.9,
+    "correct": 18,
+    "total": 20
+  },
+  "winner": "B"
+}
